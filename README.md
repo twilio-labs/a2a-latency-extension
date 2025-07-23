@@ -11,7 +11,7 @@ This extension provides two methods by which a server can inform an upstream cli
 
 The `params` field in the AgentExtension object should, if possible, publish the expected latency that the client will experience before receiving a response from the server.
 
-```json
+```javascript
   {
     capabilities: {
       ...
