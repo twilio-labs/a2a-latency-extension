@@ -12,34 +12,34 @@ This extension provides two methods by which a server can inform an upstream cli
 The `params` field in the AgentExtension object should, if possible, publish the expected latency that the client will experience before receiving a response from the server.
 
 ```json
-  ...
-  capabilities: {
-    ...
-    extensions: [
-      {
-        uri: "https://github.com/twilio-labs/a2a-latency-extension",
-        description: "",
-        required: true,
-        params: {
-          supportsTaskLatencyUpdates: true,
-          skillLatency:
-            minLatency: ...,
-            maxLatency: ...
-            // --or--
-            p50Latency: ...,
-            p75Latency: ...,
-            p90Latency: ...,
-            p95Latency: ...,
-            p99Latency: ...
-            // --or--
-            skillName: {
-                ...
-            }
+  {
+    capabilities: {
+      ...
+      extensions: [
+        {
+          uri: "https://github.com/twilio-labs/a2a-latency-extension",
+          description: "",
+          required: true,
+          params: {
+            supportsTaskLatencyUpdates: true,
+            skillLatency:
+              minLatency: ...,
+              maxLatency: ...
+              // --or--
+              p50Latency: ...,
+              p75Latency: ...,
+              p90Latency: ...,
+              p95Latency: ...,
+              p99Latency: ...
+              // --or--
+              skillName: {
+                  ...
+              }
+          }
         }
-      }
-    ]
-  },
-  ...
+      ]
+    }
+  }
 ```
 
 This published metric allows potential clients to reference a server's latency to determine if or how to integrate as a dependency of their agent.
