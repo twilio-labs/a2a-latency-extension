@@ -14,7 +14,7 @@
   "dependencies": {
     "@twilio-labs/a2a-latency-extension": "../..",
     "@a2a-js/sdk": "^0.2.1",
-    "@langchain/core": "^0.3.57",
+    "@langchain/core": "^0.3.80",
     "@langchain/google-genai": "^0.2.14",
     "@langchain/langgraph": "^0.3.0",
     "@langchain/openai": "^0.5.12",
